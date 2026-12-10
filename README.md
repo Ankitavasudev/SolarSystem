@@ -25,6 +25,15 @@
 
 ---
 
+## Demo
+
+<p align="center">
+  <img src="docs/demo.gif" alt="The orrery running: planets orbiting the Sun at 4x speed" width="880" />
+</p>
+
+Recorded from the [live page](https://ankitavasudev.github.io/SolarSystem/) at 4×
+speed: real WebGL frames, real textures, no cutaways.
+
 ## What you're looking at
 
 A full solar system that runs from a static folder — no bundler, no framework, no server. Everything is real: NASA-scale surface maps, Saturn's rings with their actual gap structure, an asteroid belt of 2,400 rocks, two comets trailing ion tails, and the Milky Way as the skybox.
